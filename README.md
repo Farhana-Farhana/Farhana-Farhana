@@ -5,7 +5,7 @@
 
 ## 🚀 About Me
 
-- 🎓 **B.Tech – Electronics & Communication Engineering** | CGPA: **9.60**
+- 🎓 **B.Tech – Electronics & Communication Engineering** | CGPA: **9.58**
 - 🔭 **Ex-Summer Intern** at **FOSSEE , IIT BOMBAY**
 - 🔧 Passionate about **IoT, Embedded Systems and RTL Design**
 - ⚡ Love building real-world **hardware + software integrated projects**
